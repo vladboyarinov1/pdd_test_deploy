@@ -1,0 +1,57 @@
+@font-face {
+  font-family: 'Cygre';
+  src: url('../assets/fonts/Inter-Subset-500.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0020-007E, U+00A0-00FF, U+0400-052F, U+2000-206F, U+20BD;
+}
+
+@font-face {
+  font-family: 'Cygre';
+  src: url('../assets/fonts/Inter-Subset-600.woff2') format('woff2');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0020-007E, U+00A0-00FF, U+0400-052F, U+2000-206F, U+20BD;
+}
+
+@font-face {
+  font-family: 'Cygre';
+  src: url('../assets/fonts/Inter-Subset-700.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0020-007E, U+00A0-00FF, U+0400-052F, U+2000-206F, U+20BD;
+}
+
+:root {
+  --font-family: 'Cygre', sans-serif;
+
+  // line heights
+  --font-size-m: 24px;
+  --font-size-s: 16px;
+
+  // font weights
+  --font-weight-semi-bold: 600;
+
+  // font sizes
+  --line-height-l: 20px;
+  --line-height-m: 18px;
+  --line-height-s: 14px;
+  --line-height-xl: 24px;
+  --line-height-xs: 12px;
+  --line-height-xxl: 28px;
+
+  // media
+  --media-width-lg: 992px;
+  --media-width-md: 768px;
+  --media-width-sm: 576px;
+  --media-width-xl: 1200px;
+  --media-width-xll: 1435px;
+
+  -webkit-font-smoothing: antialiased;
+  letter-spacing: 0.1px;
+
+  text-rendering: optimizespeed;
+}

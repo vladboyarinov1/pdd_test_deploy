@@ -1,0 +1,14 @@
+<svg width="24.000000" height="24.000000" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <desc>
+        Created with Pixso.
+    </desc>
+    <defs>
+        <clipPath id="clip239_10369">
+            <rect id="Icons" rx="0.000000" width="23.000000" height="23.000000" transform="translate(0.500000 0.500000)" fill="white" fill-opacity="0"/>
+        </clipPath>
+    </defs>
+    <rect id="Icons" rx="0.000000" width="23.000000" height="23.000000" transform="translate(0.500000 0.500000)" fill="#FFFFFF" fill-opacity="0"/>
+    <g clip-path="url(#clip239_10369)">
+        <path id="Vector" d="M10 6.22L10 17.77C10 18.54 10.83 19.02 11.5 18.63L21.5 12.86C22.16 12.48 22.16 11.51 21.5 11.13L11.5 5.36C10.83 4.97 10 5.45 10 6.22ZM6 17.77C6 18.54 6.83 19.02 7.5 18.63C7.8 18.46 8 18.13 8 17.77L8 6.22C8 5.86 7.8 5.53 7.5 5.36C6.83 4.97 6 5.45 6 6.22L6 17.77ZM2 17.77C2 18.54 2.83 19.02 3.5 18.63C3.8 18.46 4 18.13 4 17.77L4 6.22C4 5.86 3.8 5.53 3.5 5.36C2.83 4.97 2 5.45 2 6.22L2 17.77Z" fill="currentColor" fill-opacity="1.000000" fill-rule="nonzero"/>
+    </g>
+</svg>

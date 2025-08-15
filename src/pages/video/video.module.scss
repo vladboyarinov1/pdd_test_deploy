@@ -1,0 +1,71 @@
+.wrapper {
+  padding-bottom: 80px;
+}
+.progress {
+  margin: 0 auto 20px;
+  width: 90%;
+}
+
+.cardLink {
+  color: inherit;
+  display: block;
+  margin: 0;
+  padding: 0;
+  text-decoration: none;
+  width: 100%;
+}
+
+.title {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: 1fr 136px;
+  transition: all 0.4s ease-in-out;
+}
+.titleInactive {
+  transition: all 0.4s ease-in-out;
+}
+.titleActive {
+  margin-bottom: 24px;
+  transition: all 0.4s ease-in-out;
+}
+
+.textContainer {
+  white-space: normal;
+  word-break: break-word;
+}
+
+.photoPreview {
+  border-radius: 16px;
+  height: 78px;
+  overflow: hidden;
+}
+
+.photoPreview img {
+  display: block;
+  height: 100%;
+  object-fit: cover;
+  width: 100%;
+}
+
+.info {
+  display: flex;
+  justify-content: space-between;
+  text-align: center;
+}
+.statusText {
+  color: var(--caption);
+}
+
+.timeNumber {
+  display: flex;
+  gap: 20px;
+  text-align: center;
+}
+
+.photoPreview {
+  position: relative;
+}
+
+.watchedCard {
+  background-color: rgba(59, 184, 101, 0.25);
+}

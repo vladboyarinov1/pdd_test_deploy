@@ -1,0 +1,25 @@
+.container {
+  height: 260px;
+  max-height: 80vh;
+  max-width: 80vw;
+  position: relative;
+  width: 260px;
+}
+
+.gradientCircle {
+  border-radius: 50%;
+  height: 100%;
+  -webkit-mask-repeat: no-repeat;
+
+  mask-repeat: no-repeat;
+  transition: box-shadow 0.5s ease;
+  width: 100%;
+}
+
+.iconWrapper {
+  left: 50%;
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 1;
+}

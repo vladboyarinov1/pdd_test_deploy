@@ -1,0 +1,46 @@
+.barContainer {
+  display: flex;
+  height: 64px;
+  width: 100%;
+}
+
+.leftSection {
+  align-items: end;
+  background: linear-gradient(28.738deg, #3bb865 0%, #f5e63f 100%);
+  border-radius: 16px;
+  display: flex;
+  flex: 1;
+  justify-content: end;
+  padding: 10px;
+  position: relative;
+  z-index: 2;
+}
+
+.rightSection {
+  align-items: end;
+  background: linear-gradient(28.738deg, #f5e63f 0%, #d3303e 100%);
+  border-radius: 0 16px 16px 0;
+  display: flex;
+  flex: 1;
+  justify-content: end;
+  margin-left: -16px;
+  padding: 10px;
+  position: relative;
+  z-index: 1;
+}
+
+.rightSection::before {
+  border-radius: 0 16px 16px 0;
+  bottom: 0;
+  box-shadow: 3px 0 7px rgba(0, 0, 0, 0.3);
+  content: '';
+  left: 0;
+  pointer-events: none;
+  position: absolute;
+  top: 0;
+  width: 16px;
+}
+
+.number {
+  color: #29302c;
+}

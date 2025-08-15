@@ -1,0 +1,131 @@
+.layout {
+  background-color: var(--primary-main-bg);
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+
+.header {
+  align-items: center;
+  display: flex;
+  gap: 10px;
+  justify-content: space-between;
+  margin: 0 auto;
+  padding: 8px 0 20px;
+  position: relative;
+  width: 90%;
+  z-index: 2;
+}
+
+.logo {
+  align-items: center;
+  display: flex;
+  width: 93px;
+}
+
+.switch {
+  align-items: center;
+  display: flex;
+  gap: 13px;
+}
+
+@media (pointer: coarse) {
+  .category {
+    transform: translateY(-2px);
+  }
+}
+
+.container {
+  flex-grow: 1;
+  overflow-y: auto;
+  padding: 12px 6px;
+}
+
+.currentPageBtn {
+  align-items: center;
+  display: flex;
+  gap: 10px;
+}
+
+.breadcrumbText {
+  align-items: center;
+  display: flex;
+  line-height: 1;
+  //transform: translateY(-2px);
+  white-space: normal;
+  word-break: break-word;
+}
+
+.arrowIcon {
+  align-items: center;
+  display: flex;
+}
+
+.bottomNav {
+  bottom: 0;
+  left: 0;
+  padding: 25px 50px;
+  position: fixed;
+  width: 100%;
+  z-index: 5;
+}
+
+.lightGradient {
+  background: linear-gradient(
+    0deg,
+    #e9f0ee 0%,
+    rgba(233, 240, 238, 50%) 57%,
+    rgba(233, 240, 238, 0%) 100%
+  );
+}
+
+.darkGradient {
+  background: linear-gradient(
+    0deg,
+    #17241d 0%,
+    rgba(23, 36, 29, 50%) 57%,
+    rgba(23, 36, 29, 0%) 100%
+  );
+}
+.button {
+  position: absolute;
+  bottom: 20px;
+  color: var(--primary-container);
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: var(--outline);
+  width: 70%;
+  border-radius: 20px;
+  padding: 14px 0 20px;
+  & > span {
+    transform: translateY(2px);
+  }
+}
+.scrollTopButton {
+  position: fixed;
+  bottom: 15%;
+  right: 3%;
+  width: 40px;
+  height: 40px;
+  background-color: rgba(59, 184, 101, 0.56);
+  color: black;
+  border: none;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 1000;
+}
+.headerWrapper {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  transition: transform 0.2s ease-in-out;
+}
+
+.hidden {
+  transform: translateY(-100%);
+}

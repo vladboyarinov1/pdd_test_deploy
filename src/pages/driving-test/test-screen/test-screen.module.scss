@@ -1,0 +1,134 @@
+.wrapper {
+  //margin-bottom: 50px;
+}
+
+.time {
+  display: flex;
+  justify-content: center;
+}
+.commentContainer {
+  margin-top: 24px;
+}
+.questionNumbersContainer {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+  overflow: hidden;
+  -ms-overflow-style: none;
+  overflow-x: auto;
+  scrollbar-width: none;
+  white-space: nowrap;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+.answerOption {
+  margin-bottom: 24px;
+}
+img {
+  border-radius: 20px;
+  display: block;
+  max-height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+.questionNumber {
+  align-items: center;
+  border-radius: 20px;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  padding: 6px 11px;
+}
+
+@media (pointer: coarse) {
+  .questionNumber {
+    padding-top: 3px;
+  }
+}
+
+.questionText {
+  margin-bottom: 24px;
+}
+.question {
+  margin-bottom: 24px;
+  display: flex;
+}
+.num {
+  margin-right: 5px;
+}
+.resultButtons {
+  width: 75%;
+  margin: 0 auto;
+}
+
+.mainButton {
+  margin-top: 23px;
+  margin-bottom: 20px;
+}
+
+.progress {
+  margin: 20px 0 12px;
+}
+
+.resultWrapper {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  line-height: 1.4;
+}
+.questionComment {
+  margin-top: 32px;
+}
+.resultTime {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 15px;
+}
+
+.resultTitle {
+  display: flex;
+  justify-content: center;
+}
+
+.progressInfo {
+  display: flex;
+  justify-content: space-between;
+}
+
+.answerOption {
+  background-color: var(--primary-main-bg);
+  border-radius: 20px;
+  cursor: pointer;
+  margin: 4px 0;
+  padding: 24px 16px;
+  transition: all 0.2s ease-in-out;
+}
+
+.correctnessText {
+  margin-top: 16px;
+}
+
+.selectedAnswer {
+  background-color: #dd434d40;
+  cursor: default;
+  display: flex;
+  flex-direction: column;
+}
+
+.answer {
+  margin-bottom: 16px;
+}
+
+.hintContainer {
+  background-color: #dd434d40;
+  border-radius: 20px;
+  margin-top: 16px;
+  padding: 24px 16px;
+}
+
+.controlPanel {
+  margin-top: 16px;
+}

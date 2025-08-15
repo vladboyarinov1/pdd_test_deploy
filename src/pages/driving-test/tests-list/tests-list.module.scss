@@ -1,0 +1,16 @@
+.header {
+  align-items: start;
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+  text-align: center;
+}
+.circleStats {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 16px 0 24px;
+}
+.topicName {
+  text-align: start;
+}

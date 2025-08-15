@@ -1,0 +1,122 @@
+*,
+*::before,
+*::after {
+  border: none;
+  box-sizing: border-box;
+  color: inherit;
+  font-family: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+  margin: 0;
+  outline: none;
+  padding: 0;
+  text-decoration: none;
+}
+
+html {
+  font-size: 16px;
+  font-family: Arial, sans-serif;
+  color: #000;
+}
+
+body {
+  line-height: 1.5;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+p,
+b,
+strong,
+i,
+em,
+span,
+div {
+  font-size: inherit;
+  font-weight: inherit;
+  font-style: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+tr,
+td,
+th {
+  padding: 0;
+  border: none;
+}
+
+.h1 {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.body {
+  font-size: 1rem;
+}
+
+.link {
+  color: blue;
+  text-decoration: underline;
+}
+
+.title {
+  color: var(--primary);
+  font-size: 24px;
+  white-space: normal;
+  word-break: break-word;
+}
+
+.subtitle {
+  font-size: 20px;
+  color: var(--primary);
+  line-height: 1.1;
+  white-space: normal;
+  word-break: break-word;
+}
+
+.caption {
+  font-size: 16px;
+  color: var(--caption);
+}
+
+.rich {
+  font-size: 16px;
+  color: var(--primary);
+}
+
+.around {
+  white-space: normal;
+  overflow-wrap: break-word;
+  word-break: normal;
+  hyphens: auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 2 / 1;
+
+  border: 3px solid var(--caption);
+  border-radius: 50%;
+  padding: 0.1rem 0.4rem 0.1rem;
+}

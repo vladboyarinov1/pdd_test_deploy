@@ -1,0 +1,68 @@
+html {
+  box-sizing: border-box;
+  font-size: 100%;
+
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-font-smoothing: antialiased;
+}
+
+html,
+section {
+  overflow-x: hidden;
+  width: 100%;
+}
+
+html,
+body {
+  overflow: hidden;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+input,
+button,
+select,
+textarea,
+optgroup,
+option {
+  color: inherit;
+  font-family: inherit;
+  font-size: inherit;
+  font-style: inherit;
+  font-weight: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+a:not([class]) {
+  text-decoration-skip-ink: auto;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+* {
+  -webkit-tap-highlight-color: transparent;
+  -webkit-touch-callout: none;
+}
+
+//.ios span {
+//  transform: translateY(-2px);
+//}
+body {
+  background-color: var(--primary-container);
+  font-family: var(--font-family), serif;
+  font-size: var(--font-size-s);
+  font-weight: var(--font-weight-semi-bold);
+}

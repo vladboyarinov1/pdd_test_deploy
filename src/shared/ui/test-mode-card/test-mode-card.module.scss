@@ -1,0 +1,17 @@
+.titleInfo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.stats {
+  display: flex;
+  justify-content: space-between;
+  margin: 32px 0;
+}
+.empty {
+  margin-bottom: 32px;
+}
+.button {
+  padding: 0 30px;
+}

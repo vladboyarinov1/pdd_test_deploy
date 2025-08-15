@@ -1,0 +1,35 @@
+.nav-container {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  z-index: 999;
+}
+
+.toggle-group {
+  display: flex;
+  justify-content: space-around;
+  width: 100%;
+}
+
+.toggle-item {
+  align-items: center;
+  border-radius: 12px;
+  color: var(--caption);
+  display: flex;
+  font-size: 24px;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.toggle-item[data-state='on'] {
+  color: var(--outline);
+}
+
+.special {
+  background: linear-gradient(65deg, var(--outline), #f5e63f);
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  color: var(--white-text);
+  padding: 6px;
+}

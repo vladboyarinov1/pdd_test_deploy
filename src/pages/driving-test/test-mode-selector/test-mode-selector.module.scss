@@ -1,0 +1,79 @@
+.wrapper {
+  margin: 0 auto;
+  max-width: 890px;
+}
+
+.page {
+  position: relative;
+  z-index: 0;
+  margin-bottom: 60px;
+  background-color: var(--primary-main-bg);
+}
+
+.backgroundDark,
+.backgroundLight {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: -1;
+  transform: translateY(-50px);
+  background-position: center, center;
+  background-repeat: no-repeat, no-repeat;
+  background-size: contain, cover;
+  opacity: 1;
+  transition: opacity 0.1s ease-in-out;
+}
+
+.backgroundDark {
+  background-image:
+    url('../../../shared/assets/icons/third.webp'),
+    linear-gradient(
+      rgba(41, 48, 44, 1) 0%,
+      rgba(172, 207, 65, 0.3) 20%,
+      rgba(59, 184, 101, 0.3) 45%,
+      rgba(59, 184, 101, 0.4) 60%,
+      rgba(41, 48, 44, 0.8) 85%,
+      rgba(41, 48, 44, 0.5) 95%,
+      rgba(41, 48, 44, 0) 100%
+    );
+}
+
+.backgroundLight {
+  background-image:
+    url('../../../shared/assets/icons/third.webp'),
+    linear-gradient(
+      rgba(255, 255, 255, 0.03) 0%,
+      rgba(172, 207, 65, 0.6) 20%,
+      rgba(59, 184, 101, 0.8) 45%,
+      rgba(59, 184, 101, 0.6) 60%,
+      rgba(59, 184, 101, 0.4) 75%,
+      rgba(59, 184, 101, 0.2) 85%,
+      rgba(59, 184, 101, 0) 100%
+    );
+  //filter: blur(10px);
+}
+
+.fadeOut {
+  opacity: 0 !important;
+}
+
+.content {
+  //margin-top: 50vh;
+  margin-top: 35vh;
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+}
+.stats {
+  display: flex;
+  justify-content: space-between;
+  margin: 32px 0;
+}
+
+.sentinel {
+  height: 1px;
+}
